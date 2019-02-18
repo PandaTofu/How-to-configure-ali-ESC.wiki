@@ -23,9 +23,7 @@ Type **python** to check if the python version is python3.5.x
 ## Extra works
 * Make yum works.
 
-  _Due to yum is based on python2.7, but python3.5 is not backward compatible. To fix this problem, we need to change yum script_
-
-  Edit the below scripts to modify python path from /usr/bin/python to **/usr/bin/python2.7**
+  Due to yum is based on python2.7, but python3.5 is not backward compatible. To fix this problem, we need to edit the below yum scripts to modify python path from /usr/bin/python to **/usr/bin/python2.7**:
 
   /usr/bin/yum
 
