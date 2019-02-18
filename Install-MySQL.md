@@ -13,7 +13,11 @@ Reference link: https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-r
 
 ## 4. Connect to MySQL and update password
 * Get the initial root password
+
   `grep 'temporary password' /var/log/mysqld.log`
+
 * Connect to MySQL and change the root password
+
   `mysql -uroot -p`
+
   `ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';`
