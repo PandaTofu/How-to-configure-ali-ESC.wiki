@@ -18,7 +18,9 @@ ln -s /usr/local/python35/bin/python3.5 /bin/python
 Type **python **to check if the python version is python3.5.x
 
 ## Extra works
-* Due to **yum ** is based on python2.7, but python3.5 is not backward compatible. To fix this problem, we need to change yum script
+* Due to **yum ** is based on python2.7, but python3.5 is not backward compatible. To fix this problem, we need to change yum script \n
 Edit the below scripts to modify python path from _/usr/bin/python_ to _/usr/bin/python2.7_
 /usr/bin/yum
 /usr/libexec/urlgrabber-ext-down
+* Change pip import path to python3.5
+Edit /usr/bin/pip and modify python path to /usr/bin/python
